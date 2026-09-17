@@ -1,13 +1,8 @@
 
 # Hi, I'm Samuele Brandi (Zamv00) 👤
 
-- ❓ I'm a 18 year old beginner CTF player with **@napwnli**
-- ⚔️ The categories I'm good at are: 🌐Web and 🎲Misc
+- ❓ 19 year old software developer and CTF player with **@napwnli**
 - 🛡️CyberChallenge.IT 2025 Finalist
-
-## Github Stats📈
-![Contributions](https://nirzak-streak-stats.vercel.app/?user=Zamv00&theme=dark&hide_border=false)<br/>
-![Most used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zamv00&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
 
 ## OliCyber Stats📊
 <img src="https://raw.githubusercontent.com/Zamv00/ocbadge/main/card.svg"/>
